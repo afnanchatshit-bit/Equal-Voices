@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+faster-whisper
+edge-tts
+python-multipart
+transformers
+torch

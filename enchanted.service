@@ -1,0 +1,12 @@
+[Unit]
+Description=Enchanted Class Notebook server
+After=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/enchanted-server
+ExecStart=/home/pi/enchanted-server/venv/bin/uvicorn server:app --host 0.0.0.0 --port 8000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
